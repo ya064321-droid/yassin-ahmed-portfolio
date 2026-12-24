@@ -13,3 +13,7 @@ Artwork table:
 Sold artworks and purchase amounts, using an INNER JOIN:
 
 ![Sold artworks](images/sold-artworks.png)
+
+## Run it
+
+Open `art_gallery.sql` in SQL Server Management Studio and execute it. The script creates the `ArtGallerySimpleDB` database, adds sample data and runs the queries.
