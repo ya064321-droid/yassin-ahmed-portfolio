@@ -8,6 +8,8 @@ A segmented network for HR, Finance, Sales and IT that connects two sites, built
 - DHCP and DNS services.
 - WPA2 Wi-Fi, access control lists and port security.
 
+Open `corporate-network.pkt` in Cisco Packet Tracer 9.0 or later to explore the network.
+
 ## Tests
 
 Devices in different departments can reach each other:
